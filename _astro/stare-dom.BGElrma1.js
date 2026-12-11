@@ -1,0 +1,1 @@
+import{n as e}from"./program.Cb0XmUVO.js";function t(t=document){t.querySelectorAll(`[data-program]`).forEach(t=>{let n=e({program:JSON.parse(t.dataset.program||`null`)}),r=t.querySelector(`[data-stare-text]`);r&&(r.textContent=n.text),t.dataset.stare=n.tip,t.hidden=!1})}export{t};
